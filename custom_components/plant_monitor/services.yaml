@@ -1,0 +1,112 @@
+log_watered:
+  name: Log Watered
+  description: Log a watering event for a plant, resetting its water status to OK.
+  fields:
+    entity_id:
+      name: Entity
+      description: Any entity belonging to the plant (e.g. sensor.zaatar_water_status).
+      required: true
+      selector:
+        entity:
+          integration: plant_monitor
+    notes:
+      name: Notes
+      description: Optional notes about this watering event.
+      required: false
+      example: "Used filtered water, soil was very dry"
+      selector:
+        text:
+
+log_pruned:
+  name: Log Pruned
+  description: Log a pruning event for a plant.
+  fields:
+    entity_id:
+      name: Entity
+      description: Any entity belonging to the plant.
+      required: true
+      selector:
+        entity:
+          integration: plant_monitor
+    notes:
+      name: Notes
+      description: Optional notes about this pruning event.
+      required: false
+      example: "Removed dead leaves and trimmed top growth"
+      selector:
+        text:
+
+log_fertilized:
+  name: Log Fertilized
+  description: Log a fertilizing event for a plant.
+  fields:
+    entity_id:
+      name: Entity
+      description: Any entity belonging to the plant.
+      required: true
+      selector:
+        entity:
+          integration: plant_monitor
+    notes:
+      name: Notes
+      description: Optional notes about this fertilizing event.
+      required: false
+      example: "Applied 10-10-10 liquid fertilizer, half strength"
+      selector:
+        text:
+
+log_custom_event:
+  name: Log Custom Event
+  description: Log a freeform care event for a plant.
+  fields:
+    entity_id:
+      name: Entity
+      description: Any entity belonging to the plant.
+      required: true
+      selector:
+        entity:
+          integration: plant_monitor
+    event_type:
+      name: Event Type
+      description: The type of custom event (e.g. repotted, pest_treatment, transplanted).
+      required: true
+      example: "repotted"
+      selector:
+        text:
+    notes:
+      name: Notes
+      description: Optional notes about this event.
+      required: false
+      selector:
+        text:
+
+ask_claude:
+  name: Ask Claude
+  description: Ask Claude AI a question about a plant. The response is stored in the entity attributes and sent as a persistent notification.
+  fields:
+    entity_id:
+      name: Entity
+      description: Any entity belonging to the plant.
+      required: true
+      selector:
+        entity:
+          integration: plant_monitor
+    question:
+      name: Question
+      description: Your question about the plant.
+      required: true
+      example: "Why are the leaves turning yellow?"
+      selector:
+        text:
+
+regenerate_metadata:
+  name: Regenerate Metadata
+  description: Re-generate the plant metadata JSON via Claude AI using the stored plant name and climate config. Overwrites the existing JSON and reloads the integration.
+  fields:
+    entity_id:
+      name: Entity
+      description: Any entity belonging to the plant.
+      required: true
+      selector:
+        entity:
+          integration: plant_monitor

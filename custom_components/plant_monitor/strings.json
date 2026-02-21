@@ -1,0 +1,74 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Plant Monitor Setup",
+        "description": "Choose how to add a plant to monitor.",
+        "data": {
+          "setup_path": "Setup method"
+        }
+      },
+      "import_json": {
+        "title": "Import Plant JSON",
+        "description": "Enter the filename or path to an existing plant metadata JSON.\n\n{available_files}",
+        "data": {
+          "plant_path": "JSON file path (relative to plants/ or absolute)"
+        }
+      },
+      "generate_input": {
+        "title": "Generate Plant Profile via Claude",
+        "description": "Enter the plant details and Claude will generate a complete care profile.\n\n{error_detail}",
+        "data": {
+          "plant_name": "Plant name (common or scientific)",
+          "climate": "Climate / location description",
+          "indoor_outdoor": "Growing context",
+          "claude_api_key": "Claude API key (optional if set in secrets.yaml)"
+        }
+      },
+      "plant_details": {
+        "title": "Plant Display Settings",
+        "description": "Configure how this plant appears in Home Assistant.",
+        "data": {
+          "display_label": "Display name / label",
+          "hemisphere": "Hemisphere (for season calculation)"
+        }
+      },
+      "confirm": {
+        "title": "Confirm Plant Setup",
+        "description": "Plant: **{plant_name}** ({scientific_name})\n\nWatering intervals: {watering_intervals}\nPruning intervals: {pruning_intervals}\nSchema version: {schema_version}\nLabel: {label}\n\nConfirm to create the plant monitor.",
+        "data": {}
+      }
+    },
+    "error": {
+      "invalid_json": "Invalid or missing plant JSON file. Check the path and schema.",
+      "no_api_key": "No Claude API key provided. Set it in the form or in secrets.yaml as 'claude_api_key'.",
+      "claude_error": "Claude API error. Check your API key and try again.",
+      "claude_invalid_response": "Claude returned an invalid plant profile. Please retry."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Plant Monitor Options",
+        "description": "Adjust settings for this plant.",
+        "data": {
+          "display_label": "Display name / label",
+          "hemisphere": "Hemisphere",
+          "notification_cooldown": "Notification cooldown (hours)",
+          "claude_api_key": "Claude API key (leave blank to keep current)",
+          "regenerate_metadata": "Regenerate plant profile via Claude"
+        }
+      },
+      "regenerate_confirm": {
+        "title": "Regenerate Plant Profile",
+        "description": "This will use Claude to regenerate the care profile for **{plant_name}** and overwrite the existing JSON file. Continue?",
+        "data": {}
+      }
+    },
+    "error": {
+      "no_api_key": "No Claude API key available.",
+      "claude_error": "Claude API error during regeneration.",
+      "claude_invalid_response": "Claude returned an invalid plant profile."
+    }
+  }
+}

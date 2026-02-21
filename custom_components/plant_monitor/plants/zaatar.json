@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "plant_id": "origanum_syriacum",
+  "common_name": "Za'atar",
+  "scientific_name": "Origanum syriacum",
+  "climate_zone": ["mediterranean"],
+  "indoor": false,
+  "care": {
+    "watering": {
+      "interval_days": {
+        "spring": 4,
+        "summer": 3,
+        "autumn": 5,
+        "winter": 8
+      },
+      "tolerance_days": 2,
+      "rain_threshold_mm": 15,
+      "notes": "Za'atar is drought-tolerant once established but benefits from regular watering during hot summers. Allow soil to dry between waterings. Reduce significantly in winter. Overwatering causes root rot."
+    },
+    "pruning": {
+      "interval_days": {
+        "spring": 21,
+        "summer": 14,
+        "autumn": 30,
+        "winter": null
+      },
+      "best_time": "morning",
+      "notes": "Harvest by cutting stems above the lowest set of leaves. Regular harvesting encourages bushy growth. Avoid pruning more than one-third of the plant at once. Do not prune in winter dormancy."
+    },
+    "fertilizing": {
+      "interval_days": {
+        "spring": 30,
+        "summer": 30,
+        "autumn": 45,
+        "winter": null
+      },
+      "type": "Balanced organic fertilizer (5-5-5) or compost tea",
+      "notes": "Za'atar prefers lean soil and does not need heavy fertilization. Over-fertilizing reduces essential oil concentration and flavor intensity. A light feeding in spring and summer is sufficient."
+    },
+    "sunlight": {
+      "hours_min": 6,
+      "hours_max": 10,
+      "type": "full sun"
+    },
+    "temperature": {
+      "min_c": -5,
+      "optimal_min_c": 15,
+      "optimal_max_c": 35,
+      "frost_hardy": false
+    }
+  },
+  "harvest": {
+    "best_time": "Morning, after dew has dried but before peak heat",
+    "peak_season": ["spring", "summer"],
+    "notes": "Harvest leaves and tender stems when the plant is actively growing. Flavor is most intense just before flowering. Can be dried for year-round use — hang bundles in a dry, well-ventilated area."
+  },
+  "uses": {
+    "culinary": [
+      "Traditional za'atar spice blend (mixed with sumac and sesame seeds)",
+      "Fresh in salads, flatbreads, and labneh",
+      "Herbal tea (fresh or dried leaves)",
+      "Seasoning for grilled meats and vegetables",
+      "Infused olive oil"
+    ],
+    "medicinal": [
+      "Traditionally used as an antiseptic and digestive aid",
+      "Contains thymol and carvacrol with antimicrobial properties",
+      "Used in folk medicine for respiratory ailments"
+    ],
+    "companion_planting": [
+      "Tomatoes — repels aphids and whiteflies",
+      "Peppers — attracts beneficial pollinators",
+      "Cabbage family — deters cabbage moths",
+      "Avoid planting near mint (competes aggressively)"
+    ]
+  },
+  "tips": [
+    "Plant in well-draining soil with added sand or perlite — za'atar hates wet feet",
+    "Mulch lightly with gravel rather than organic mulch to prevent crown rot",
+    "Pinch flower buds to prolong leaf harvest, or let some bloom for bees",
+    "In Mediterranean climates, za'atar can be left outdoors year-round but protect from heavy frost",
+    "Propagate easily from stem cuttings in spring — root in water or moist sand"
+  ],
+  "notifications": {
+    "watering_warning_days_before": 1,
+    "pruning_reminder": true,
+    "seasonal_tips": true
+  }
+}
